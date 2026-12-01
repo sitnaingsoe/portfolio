@@ -1,4 +1,5 @@
-import { createTheme, PaletteMode } from "@mui/material/styles";
+import type { PaletteMode } from "@mui/material";
+import { createTheme } from "@mui/material/styles";
 
 export function buildPortfolioTheme(mode: PaletteMode, fontFamily: string, monoFontFamily: string) {
   const isDark = mode === "dark";

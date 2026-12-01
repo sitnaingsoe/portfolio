@@ -1,5 +1,6 @@
 import React, { createContext, useContext, useEffect, useMemo, useState } from "react";
-import { PaletteMode, ThemeProvider } from "@mui/material/styles";
+import type { PaletteMode } from "@mui/material";
+import { ThemeProvider } from "@mui/material/styles";
 import CssBaseline from "@mui/material/CssBaseline";
 import { buildPortfolioTheme } from "@/theme/theme";
 
