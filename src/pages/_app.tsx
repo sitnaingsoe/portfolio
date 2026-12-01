@@ -1,25 +1,24 @@
 import "@/styles/globals.css";
+import "@fontsource/plus-jakarta-sans/400.css";
+import "@fontsource/plus-jakarta-sans/500.css";
+import "@fontsource/plus-jakarta-sans/600.css";
+import "@fontsource/plus-jakarta-sans/700.css";
+import "@fontsource/plus-jakarta-sans/800.css";
+import "@fontsource/jetbrains-mono/400.css";
+import "@fontsource/jetbrains-mono/500.css";
+import "@fontsource/jetbrains-mono/600.css";
+import "@fontsource/jetbrains-mono/700.css";
 import type { AppProps } from "next/app";
-import { JetBrains_Mono, Plus_Jakarta_Sans } from "next/font/google";
 import { PortfolioThemeProvider } from "@/context/ThemeModeContext";
 
-const plusJakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  display: "swap",
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
+const PLUS_JAKARTA_FONT = "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif";
+const JETBRAINS_MONO_FONT = "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace";
 
 export default function App({ Component, pageProps }: AppProps) {
   return (
     <PortfolioThemeProvider
-      fontFamily={plusJakarta.style.fontFamily}
-      monoFontFamily={jetbrainsMono.style.fontFamily}
+      fontFamily={PLUS_JAKARTA_FONT}
+      monoFontFamily={JETBRAINS_MONO_FONT}
     >
       <Component {...pageProps} />
     </PortfolioThemeProvider>
